@@ -1,16 +1,47 @@
-# React + Vite
+#### A full-stack web application.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+Recipe Discovery App: An application using a recipe API showcasing different types of recipes
 
-Currently, two official plugins are available:
+## Table of Contents
+* [Technologies Used](#technologiesused)
+* [Features](#features)
+* [Design](#design)
+* [Project Next Steps](#nextsteps)
+* [Deployed App](#deployment)
+* [About the Author](#author)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## <a name="technologiesused"></a>Technologies Used
+* JavaScript
+* HTML
+* CSS
+* React
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
+Users can search through recipes based off of main ingredient
 
-## Expanding the ESLint configuration
+## Whiteboard Images
+*can be found in project Images folder
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Trello Planning
+* N/A
+
+## <a name="design"></a>Design
+* Design elements implemented using HTML5 and CSS3. 
+
+
+## <a name="nextsteps"></a>Project Next Steps
+* Allow the user to click on a link to watch a video tutorial
+
+## <a name="deployment"></a>Deployed Link
+[Netlify] https://recipe-discovery-app1.netlify.app/
+
+* You can view the repository:
+[Github.com] https://github.com/Shallen-99/Recipe-Discovery-App.git
+* If unable to view please go live locally through VS Code
+
+## <a name="author"></a>About The Author
+I build applications and mini projects tied to my various interests. I look for creative solutions to real world problems and think of technical ways to address them. While no application is ever perfect I find joy in the process and all my final products!
+    
+## Works Cited:

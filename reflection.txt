@@ -1,0 +1,8 @@
+The most challenging part of this project was managing asynchronous data fetching across
+ multiple pages while keeping the UI responsive and avoiding duplicated logic.
+
+
+I created a reusable useFetch custom hook to centralize all data-fetching logic. This reduced
+ duplicated code and made components cleaner and easier to read. I also used the Context API 
+ with a useLocalStorage hook to manage favorite recipes globally and persist them across sessions,
+  which avoided prop drilling and improved the overall structure of the app.
