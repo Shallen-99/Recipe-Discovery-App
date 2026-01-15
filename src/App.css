@@ -1,0 +1,190 @@
+/* -------------------- */
+/* GLOBAL STYLES */
+/* -------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  background-color: #f9fafb;
+  color: #1f2933;
+}
+
+/* -------------------- */
+/* NAVBAR */
+/* -------------------- */
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: #0f172a;
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+nav form {
+  margin-left: auto;
+}
+
+nav input {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+/* -------------------- */
+/* PAGE LAYOUT */
+/* -------------------- */
+
+h1 {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+div {
+  padding: 0.5rem;
+}
+
+/* -------------------- */
+/* RECIPE GRID LAYOUT */
+/* -------------------- */
+
+.recipe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* -------------------- */
+/* CATEGORY LIST */
+/* -------------------- */
+
+a p {
+  background-color: white;
+  margin: 0.5rem auto;
+  padding: 0.75rem;
+  max-width: 400px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+a p:hover {
+  background-color: #e0f2fe;
+}
+
+/* -------------------- */
+/* RECIPE GRID */
+/* -------------------- */
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1rem;
+  max-width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin: 0.75rem 0;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  text-decoration: none;
+  color: white;
+  background-color: #2563eb;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.card a:hover {
+  background-color: #1d4ed8;
+}
+
+/* -------------------- */
+/* RECIPE DETAIL PAGE */
+/* -------------------- */
+
+img {
+  display: block;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+p {
+  max-width: 800px;
+  margin: 1rem auto;
+  line-height: 1.6;
+}
+
+/* -------------------- */
+/* BUTTONS */
+/* -------------------- */
+
+button {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background-color: #22c55e;
+  color: white;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
+
+/* -------------------- */
+/* FAVORITES PAGE */
+/* -------------------- */
+
+.favorites-empty {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+
+/* -------------------- */
+/* LOADING & ERRORS */
+/* -------------------- */
+
+.spinner,
+.error {
+  text-align: center;
+  margin-top: 2rem;
+  font-weight: 600;
+}
